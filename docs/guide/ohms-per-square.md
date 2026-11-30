@@ -51,8 +51,8 @@ watch that part of the animation.
 ## Sheet resistance of the SKY130 layers
 
 The sheet resistance of every layer ships with the PDK. These numbers come from
-`/foss/pdks/sky130A/libs.tech/magic/sky130A.tech`, the technology file for Magic (the layout tool
-you'll use in AD104). The block that lists them starts with the comment
+`/foss/pdks/sky130A/libs.tech/magic/sky130A.tech`, the technology file for Magic (a layout tool
+you'll meet in AD104). The block that lists them starts with the comment
 *"# Resistances are in milliohms per square"*, and here it is, abridged:
 
 ```

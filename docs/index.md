@@ -119,4 +119,4 @@ asking, for each part of an analog schematic, what shape it is and what it costs
 ## Next courses
 
 - **AD103** — Nonlinear Circuits: the diode and the MOSFET, and the regions they operate in
-- **AD104** — Layout: draw these devices yourself in Magic, DRC-clean and LVS-clean
+- **AD104** — Layout: draw these devices yourself in Magic or KLayout, DRC-clean and LVS-clean

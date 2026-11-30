@@ -140,9 +140,10 @@ explaining what you were looking at. AD103 is also where XSchem becomes your mai
 was your introduction to it.
 
 **[AD104 — Layout](https://uoftasic.com/ad104/)** is where the cross-section turns into geometry
-you draw yourself. You draw these devices in Magic, on the real stack in the table above, and then
-prove two things about them: with DRC, that a fab could make them, and with LVS, that what you
-drew is the circuit you meant. Two things from this course come back there. The **unit-device**
+you draw yourself. It comes in a Magic version and a KLayout version. In either one you
+draw these devices on the real stack in the table above, and then prove two things about them:
+with DRC, that a fab could make them, and with LVS, that what you drew is the circuit you meant.
+Two things from this course come back there. The **unit-device**
 and **common-centroid** rules from [Matching and Pelgrom's law](../guide/matching-beats-accuracy.md)
 become rectangles that you draw, and **parasitic extraction** reads your finished layout and hands
 back a netlist that includes every capacitor described on
