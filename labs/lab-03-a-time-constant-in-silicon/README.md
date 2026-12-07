@@ -7,7 +7,7 @@ package.
 
 ## Run it
 
-Inside the workbench `hpretl/iic-osic-tools:2026.08` (ngspice-47, PDK `sky130A`):
+Inside the workbench `hpretl/iic-osic-tools:2026.11` (ngspice-47, PDK `sky130A`):
 
 ```bash
 cd labs/lab-03-a-time-constant-in-silicon
@@ -37,7 +37,7 @@ The decks run without any environment setup, but `make edit` needs the noVNC des
 | `make clean` | delete the logs, data and plots in `results/`, and `xschem/simulation/` |
 
 `spice/bode.spice` loads the full `sky130.lib.spice`, the same as the other decks, so `make bode`
-takes as long as they do. It was written for a pre-flattened library, which the 2026.08 image
+takes as long as they do. It was written for a pre-flattened library, which the 2026.11 image
 doesn't have.
 
 ## Files

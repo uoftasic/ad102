@@ -7,7 +7,7 @@ the package.
 
 ## Run it
 
-Inside the workbench `hpretl/iic-osic-tools:2026.08` (ngspice-47, PDK `sky130A`):
+Inside the workbench `hpretl/iic-osic-tools:2026.11` (ngspice-47, PDK `sky130A`):
 
 ```bash
 cd labs/lab-04-two-resistors-that-disagree

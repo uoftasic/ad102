@@ -646,9 +646,9 @@ image is complete:
 
 | Tool | Command | Expect |
 |---|---|---|
-| Magic | `magic -dnull -noconsole --version` | `8.3.681` |
-| KLayout | `klayout -v` | `KLayout 0.30.11` |
-| Netgen | `netgen -batch quit \| head -1` | `Netgen 1.5.323 compiled on …` |
+| Magic | `magic -dnull -noconsole --version` | `8.3.706` |
+| KLayout | `klayout -v` | `KLayout 0.30.14` |
+| Netgen | `netgen -batch quit \| head -1` | `Netgen 1.5.332 compiled on …` |
 
 `netgen -batch quit` also prints
 `Warning: netgen command 'format' use fully-qualified name '::netgen::format'` and a second

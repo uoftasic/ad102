@@ -20,7 +20,7 @@
 *
 * This deck loads the same sky130.lib.spice tt corner as rc.spice, so it is
 * just as slow to start. It was written for a pre-flattened copy of that
-* corner, about thirty times quicker to read, which the 2026.08 image does
+* corner, about thirty times quicker to read, which the 2026.11 image does
 * not ship.
 
 .lib /foss/pdks/sky130A/libs.tech/ngspice/sky130.lib.spice tt
