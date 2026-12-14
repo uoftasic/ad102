@@ -15,7 +15,7 @@ run its targets in these parts:
 
 ## Run it
 
-Inside the workbench `hpretl/iic-osic-tools:2026.08` (ngspice-47, PDK `sky130A` at
+Inside the workbench `hpretl/iic-osic-tools:2026.11` (ngspice-47, PDK `sky130A` at
 `/foss/pdks/sky130A`):
 
 ```bash

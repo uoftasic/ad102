@@ -92,7 +92,7 @@ in your question.
 
 ## The workbench
 
-This course is pinned to the workbench image **`hpretl/iic-osic-tools:2026.08`**, which ships
+This course is pinned to the workbench image **`hpretl/iic-osic-tools:2026.11`**, which ships
 **ngspice-47** and **XSchem V3.4.8RC**. Tutorials online describe other versions, which have
 different flags, so when a command here disagrees with one you find online, use the one here:
 it's the one that runs on your machine. You'll check your versions in Lab 01, Part 1.

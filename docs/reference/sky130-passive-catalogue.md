@@ -3,7 +3,7 @@
 This page lists the resistors and capacitors SKY130 gives you, what each one costs in area, and
 where each number comes from. It's meant to stay open beside your tools while you design.
 
-We measured every resistance and capacitance below in `hpretl/iic-osic-tools:2026.08` with
+We measured every resistance and capacitance below in `hpretl/iic-osic-tools:2026.11` with
 ngspice 47: we instantiated the device at a stated geometry, simulated it and divided, rather than
 copying the value from a datasheet. Every parameter is quoted along with the file it lives in, so
 you can check any line on this page with one `grep`.

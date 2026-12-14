@@ -6,7 +6,7 @@ writeup has the steps and the expected output; this file is a quick reference.
 
 ## Run it
 
-Inside the workbench `hpretl/iic-osic-tools:2026.08` (ngspice-47, PDK `sky130A`):
+Inside the workbench `hpretl/iic-osic-tools:2026.11` (ngspice-47, PDK `sky130A`):
 
 ```bash
 cd labs/lab-02-how-big-is-a-picofarad

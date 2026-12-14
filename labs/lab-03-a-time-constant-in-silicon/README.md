@@ -7,7 +7,7 @@ package.
 
 ## Run it
 
-Inside the workbench `hpretl/iic-osic-tools:2026.08` (ngspice-47, PDK `sky130A`):
+Inside the workbench `hpretl/iic-osic-tools:2026.11` (ngspice-47, PDK `sky130A`):
 
 ```bash
 cd labs/lab-03-a-time-constant-in-silicon
@@ -37,14 +37,14 @@ The decks run without any environment setup, but `make edit` needs the noVNC des
 | `make clean` | delete the logs, data and plots in `results/`, and `xschem/simulation/` |
 
 `spice/bode.spice` loads the full `sky130.lib.spice`, the same as the other decks, so `make bode`
-takes as long as they do. It was written for a pre-flattened library, which the 2026.08 image
+takes as long as they do. It was written for a pre-flattened library, which the 2026.11 image
 doesn't have.
 
 ## Files
 
 | File | What it is |
 |---|---|
-| `spice/rc.spice` | The same RC eight ways: ideal, half-real, fully real, mis-sized, cold, hot, and one microsecond. Also measures the capacitance of a bare strip of poly. Section A is [ECE334](https://uoftasic.com/ece334-docs/)'s lab-1 RC deck, unchanged. |
+| `spice/rc.spice` | The same RC eight ways: ideal, half-real, fully real, mis-sized, cold, hot, and one microsecond. Also measures the capacitance of a bare strip of poly. Section A is ECE334's lab-1 RC deck, unchanged. |
 | `spice/my_rc.spice` | **The file you edit.** One resistor length and one capacitor side. |
 | `spice/bode.spice` | The same devices as section E in the frequency domain, with the ideal 10 kΩ × 1 pF alongside. |
 | `src/check_rc.py` | The checker. Converts every `meas` into a time constant, after subtracting the 1.005 ns step offset, and prices your design. |

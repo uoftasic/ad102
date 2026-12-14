@@ -7,7 +7,7 @@ prints that you can safely ignore.
 AD102 asks five questions of silicon: how many ohms, how many farads, how many henries, how long
 the time constant is, and how much all of that moves. Each question has a deck shape you can
 reuse, and this page shows all five, with the exact output each one produced in
-`hpretl/iic-osic-tools:2026.08`, ngspice 47, PDK `sky130A`.
+`hpretl/iic-osic-tools:2026.11`, ngspice 47, PDK `sky130A`.
 
 Every block below is an **excerpt** from a deck that ships in a lab package, and the deck's path
 is given beside it. None of them is a file for you to create; if you want to try something, run
@@ -279,7 +279,7 @@ Those are wall-clock seconds, so they change with how busy the machine is, where
 resistances don't change at all.
 
 Earlier workbench images also shipped pre-flattened files such as `sky130.lib.spice.tt.red`,
-which loaded about thirty times faster. The 2026.08 image doesn't include them, so every deck in
+which loaded about thirty times faster. The 2026.11 image doesn't include them, so every deck in
 this course, including `spice/bode.spice` in Lab 03, now loads `sky130.lib.spice`. If a deck or
 a tutorial you find elsewhere names a `.red` file, ngspice on this image stops with
 `Could not find library file`. If you're editing a lab's shipped deck, leave the `.lib` line

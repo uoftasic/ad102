@@ -43,7 +43,7 @@ exactly this.
 
 Does a `meas` on a simple RC return the $\tau$ you predict?
 
-Section A of `spice/rc.spice` is [ECE334](https://uoftasic.com/ece334-docs/)'s lab-1 RC deck,
+Section A of `spice/rc.spice` is ECE334's lab-1 RC deck,
 unchanged: a 1 kΩ/2 kΩ divider with 0.7 pF on the tap, driven by a 1.8 V pulse. If you're a UofT
 student, it's probably a version of this circuit you have already run. Section B is an ideal
 10 kΩ and an ideal 1 pF, so its $\tau$ is 10 ns by construction.
